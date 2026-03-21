@@ -26,11 +26,10 @@ This dashboard helps businesses understand customer interactions and identify ke
 
 ---
 
-## 📷 Dashboard Preview
+## 📊 Dashboard Preview
 
-## 📷 Dashboard Preview
+[![Dashboard](dashboard.png)]("C:\Users\Administrator\Pictures\Screenshots\dashboard (2).png" )
 
-"C:\Users\Administrator\Pictures\Screenshots\dashboard (2).png"
 
 ---
 
@@ -85,27 +84,7 @@ This dashboard helps businesses:
 
 ---
 
-## 🚀 How to Use
 
-1. Download the `.pbix` Power BI file from this repository.
-2. Open it using **Microsoft Power BI Desktop**.
-3. Refresh the dataset if needed.
-4. Explore the interactive visualizations.
-
----
-
-## 📂 Repository Contents
-
-```
-Customer-Analytics-Dashboard
-│
-├── Customer_Analytics_Dashboard.pbix
-├── dataset.csv
-├── dashboard.png
-└── README.md
-```
-
----
 
 
 ---
