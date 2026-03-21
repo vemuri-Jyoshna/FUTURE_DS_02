@@ -28,6 +28,8 @@ This dashboard helps businesses understand customer interactions and identify ke
 
 ## 📷 Dashboard Preview
 
+## 📷 Dashboard Preview
+
 ![Customer Analytics Dashboard](dashboard.png)
 
 ---
