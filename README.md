@@ -28,10 +28,6 @@ This dashboard helps businesses understand customer interactions and identify ke
 
 ## 📊 Dashboard Preview
 
-[![Dashboard](dashboard.png)]("C:\Users\Administrator\Pictures\Screenshots\dashboard (2).png" )
-
-
----
 
 ## 📊 Key Metrics
 
