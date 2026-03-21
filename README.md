@@ -30,7 +30,7 @@ This dashboard helps businesses understand customer interactions and identify ke
 
 ## 📷 Dashboard Preview
 
-![Customer Analytics Dashboard](dashboard.png)
+"C:\Users\Administrator\Pictures\Screenshots\dashboard (2).png"
 
 ---
 
